@@ -1,0 +1,9 @@
+{
+  "mcpServers": {
+    "ittae-calendar": {
+      "command": "uv",
+      "args": ["run", "python", "src/main.py"],
+      "cwd": "/Users/kangsiwoo/PycharmProjects/ittae-MCP"
+    }
+  }
+}

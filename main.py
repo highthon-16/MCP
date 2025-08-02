@@ -1,13 +1,7 @@
-from fastapi import FastAPI
+"""
+MCP 캘린더 서버 진입점
+"""
+from src.main import mcp
 
-app = FastAPI()
-
-
-@app.get("/")
-async def root():
-    return {"message": "Hello World"}
-
-
-@app.get("/hello/{name}")
-async def say_hello(name: str):
-    return {"message": f"Hello {name}"}
+if __name__ == "__main__":
+    mcp.run()
