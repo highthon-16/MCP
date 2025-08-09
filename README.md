@@ -2,6 +2,10 @@
 
 ADT(Algebraic Data Type) 기반의 MCP 캘린더 관리 시스템입니다.
 
+<a href="https://glama.ai/mcp/servers/@highthon-16/MCP">
+  <img width="380" height="200" src="https://glama.ai/mcp/servers/@highthon-16/MCP/badge" alt="Calendar Server MCP server" />
+</a>
+
 ## 개요
 
 이 프로젝트는 Model Context Protocol(MCP)을 사용하여 캘린더 이벤트를 관리하는 서버입니다. 
